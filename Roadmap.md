@@ -1,6 +1,6 @@
 # Roadmap
 
-- [ ] Base Implementation
+- [ ] Base implementation
   - [X] `pasta save`
   - [X] `pasta insert`
   - [X] `pasta file`
