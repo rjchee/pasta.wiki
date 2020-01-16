@@ -4,7 +4,7 @@
   - [X] `pasta save`
   - [X] `pasta insert`
   - [X] `pasta file`
-  - [ ] `pasta load`
+  - [X] `pasta load`
   - [ ] `pasta paste`
   - [ ] `pasta show`
   - [ ] `pasta list`
