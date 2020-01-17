@@ -7,7 +7,7 @@
   - [X] `pasta load`
   - [ ] `pasta paste`
   - [ ] `pasta show`
-  - [ ] `pasta list`
+  - [X] `pasta list`
   - [ ] `pasta find`
   - [ ] `pasta grep`
   - [ ] `pasta alias`
