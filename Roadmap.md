@@ -6,7 +6,7 @@
   - [X] `pasta file`
   - [X] `pasta load`
   - [ ] `pasta paste`
-  - [ ] `pasta show`
+  - [X] `pasta show`
   - [X] `pasta list`
   - [ ] `pasta find`
   - [ ] `pasta grep`
