@@ -11,8 +11,8 @@
   - [ ] `pasta find`
   - [ ] `pasta grep`
   - [ ] `pasta alias`
-  - [ ] `pasta cp`
-  - [ ] `pasta rename`
+  - [X] `pasta cp`
+  - [X] `pasta rename`
   - [ ] `pasta delete`
   - [ ] `pasta edit`
   - [X] `pasta usage`
