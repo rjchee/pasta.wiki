@@ -13,7 +13,7 @@
   - [X] `pasta alias`
   - [X] `pasta cp`
   - [X] `pasta rename`
-  - [ ] `pasta delete`
+  - [X] `pasta delete`
   - [ ] `pasta edit`
   - [X] `pasta usage`
   - [X] `pasta version`
