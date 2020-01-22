@@ -10,7 +10,7 @@
   - [X] `pasta list`
   - [ ] `pasta find`
   - [ ] `pasta grep`
-  - [ ] `pasta alias`
+  - [X] `pasta alias`
   - [X] `pasta cp`
   - [X] `pasta rename`
   - [ ] `pasta delete`
