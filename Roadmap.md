@@ -2,10 +2,11 @@
 
 - [ ] Base implementation
   - [X] `pasta save`
-  - [X] `pasta insert`
-  - [X] `pasta file`
   - [X] `pasta load`
-  - [ ] `pasta paste`
+  - [X] `pasta insert`
+  - [X] `pasta edit`
+  - [X] `pasta import`
+  - [ ] `pasta export`
   - [X] `pasta show`
   - [X] `pasta list`
   - [ ] `pasta find`
@@ -14,7 +15,6 @@
   - [X] `pasta cp`
   - [X] `pasta rename`
   - [X] `pasta delete`
-  - [X] `pasta edit`
   - [X] `pasta usage`
   - [X] `pasta version`
 - [ ] Support MacOS
