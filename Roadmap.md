@@ -14,7 +14,7 @@
   - [X] `pasta cp`
   - [X] `pasta rename`
   - [X] `pasta delete`
-  - [ ] `pasta edit`
+  - [X] `pasta edit`
   - [X] `pasta usage`
   - [X] `pasta version`
 - [ ] Support MacOS
